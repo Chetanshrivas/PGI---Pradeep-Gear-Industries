@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [
     tanstackStart(),
-    nitro({ preset: "node-server" }),
+    nitro(),
     viteReact(),
     tailwindcss(),
   ],
